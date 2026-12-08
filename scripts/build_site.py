@@ -100,7 +100,7 @@ def render(page,lang):
     if page=='index.html':
         for old in doc.xpath('//script[@id="profile-schema"]'): old.getparent().remove(old)
         schema=etree.SubElement(head,'script',id='profile-schema',type='application/ld+json')
-        schema.text=json.dumps({'@context':'https://schema.org','@type':'ProfilePage','url':url(page,lang),'mainEntity':{'@type':'Person','@id':'https://nbaroi.com/#nelson','name':'Nelson Baroi','url':'https://nbaroi.com/','jobTitle':'Director of Bangladesh Branch, AMT Engineering JSC','sameAs':['https://www.linkedin.com/in/nbaroi','https://github.com/NelsonBaroi']}},ensure_ascii=False)
+        schema.text=json.dumps({'@context':'https://schema.org','@type':'ProfilePage','url':url(page,lang),'mainEntity':{'@type':'Person','@id':'https://nbaroi.com/#nelson','name':'Nelson Baroi','url':'https://nbaroi.com/','jobTitle':'MSc Business Analytics student, Atlantic Technological University','sameAs':['https://www.linkedin.com/in/nbaroi','https://github.com/NelsonBaroi']}},ensure_ascii=False)
     result=html.tostring(doc,encoding='unicode',method='html').replace('\r','')
     return '<!DOCTYPE html>\n'+re.sub(r'\n(?:[ \t]*\n)+','\n',result)
 

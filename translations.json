@@ -130,14 +130,14 @@
     "bn": "নেলসন বারোই — অপারেশন নেতৃত্ব ও বিজনেস অ্যানালিটিক্স"
   },
   "index.meta_desc": {
-    "en": "Nelson Baroi — Director of the Bangladesh Branch at AMT Engineering JSC, working on the Rooppur Nuclear Power Plant project and preparing for an MSc in Business Analytics at ATU Galway.",
-    "ru": "Нелсон Барой — директор филиала в НРБ (AMT Engineering JSC, проект АЭС Руппур). Магистратура по бизнес-аналитике в ATU Голуэй, Ирландия.",
-    "bn": "নেলসন বারোই — এএমটি ইঞ্জিনিয়ারিং জেএসসি-র বাংলাদেশ শাখার পরিচালক (রূপপুর পারমাণবিক প্রকল্প)। এটিইউ গালওয়েতে এমএসসি বিজনেস অ্যানালিটিক্স।"
+    "en": "Nelson Baroi — Galway-based MSc Business Analytics student and former AMT Engineering branch director with seven years of infrastructure operations experience.",
+    "ru": "Нелсон Барой — магистрант бизнес-аналитики в Голуэе, бывший директор филиала AMT Engineering с семилетним опытом работы в инфраструктурных проектах.",
+    "bn": "নেলসন বাড়ৈ — গলওয়েতে বিজনেস অ্যানালিটিক্সের স্নাতকোত্তর শিক্ষার্থী এবং অবকাঠামো প্রকল্পে সাত বছরের অভিজ্ঞতাসম্পন্ন AMT Engineering-এর সাবেক শাখা পরিচালক।"
   },
   "index.header_subtitle": {
-    "en": "Director of Bangladesh Branch · AMT Engineering",
-    "ru": "Директор филиала в НРБ · AMT Engineering",
-    "bn": "বাংলাদেশ শাখার পরিচালক · এএমটি ইঞ্জিনিয়ারিং"
+    "en": "MSc Business Analytics · ATU Galway",
+    "ru": "Магистратура по бизнес-аналитике · ATU Голуэй",
+    "bn": "এমএসসি বিজনেস অ্যানালিটিক্স · ATU গলওয়ে"
   },
   "index.brand_descriptor": {
     "en": "Operations · Analytics",
@@ -165,9 +165,9 @@
     "bn": "কথা বলি"
   },
   "index.hero_eyebrow": {
-    "en": "Dhaka · Rooppur | Galway: study starts September 2026",
-    "ru": "Дакка · Руппур | Голуэй: начало учёбы в сентябре 2026",
-    "bn": "ঢাকা · রূপপুর | গলওয়ে: পড়াশোনা শুরু সেপ্টেম্বর ২০২৬"
+    "en": "Galway, Ireland · Bangladesh · Russia",
+    "ru": "Голуэй, Ирландия · Бангладеш · Россия",
+    "bn": "গলওয়ে, আয়ারল্যান্ড · বাংলাদেশ · রাশিয়া"
   },
   "index.hero_headline": {
     "en": "I connect <em>operations, people</em> and data.",
@@ -175,9 +175,9 @@
     "bn": "আমি <em>অপারেশন, মানুষ</em> ও ডেটাকে একসূত্রে আনি।"
   },
   "index.hero_intro": {
-    "en": "I lead AMT Engineering’s Bangladesh branch on the Rooppur Nuclear Power Plant project—turning complex, cross-border work into clear decisions and dependable delivery.",
-    "ru": "Я руковожу бангладешским филиалом AMT Engineering на проекте АЭС Руппур, превращая сложную международную работу в ясные решения и надёжное исполнение.",
-    "bn": "আমি রূপপুর পারমাণবিক বিদ্যুৎ কেন্দ্র প্রকল্পে এএমটি ইঞ্জিনিয়ারিংয়ের বাংলাদেশ শাখার নেতৃত্ব দিই—জটিল আন্তর্জাতিক কাজকে স্পষ্ট সিদ্ধান্ত ও নির্ভরযোগ্য বাস্তবায়নে রূপ দিই।"
+    "en": "I bring seven years of international infrastructure operations and branch leadership to business analytics. Now based in Galway, I’m developing data-driven solutions for business decisions.",
+    "ru": "Я применяю семилетний опыт международных инфраструктурных проектов и руководства филиалом в бизнес-аналитике. Сейчас в Голуэе я развиваю решения на основе данных для бизнеса.",
+    "bn": "আন্তর্জাতিক অবকাঠামো প্রকল্প ও শাখা পরিচালনার সাত বছরের অভিজ্ঞতা নিয়ে আমি বিজনেস অ্যানালিটিক্সে কাজ করছি। বর্তমানে গলওয়েতে তথ্যনির্ভর ব্যবসায়িক সিদ্ধান্তের সমাধান তৈরি করছি।"
   },
   "index.hero_primary": {
     "en": "Explore my work",
@@ -200,14 +200,14 @@
     "bn": "কর্মক্ষেত্রের ভাষা"
   },
   "index.stat_focus": {
-    "en": "MSc starts in September",
-    "ru": "Начало магистратуры в сентябре",
-    "bn": "সেপ্টেম্বরে স্নাতকোত্তর শুরু"
+    "en": "MSc in progress",
+    "ru": "Магистратура в процессе",
+    "bn": "স্নাতকোত্তর চলমান"
   },
   "index.current_role_label": {
-    "en": "Current role",
-    "ru": "Текущая должность",
-    "bn": "বর্তমান পদ"
+    "en": "Currently",
+    "ru": "Сейчас",
+    "bn": "বর্তমানে"
   },
   "index.scroll_cue": {
     "en": "Scroll to discover",
@@ -215,9 +215,9 @@
     "bn": "আরও দেখুন"
   },
   "index.current_badge": {
-    "en": "Current",
-    "ru": "Сейчас",
-    "bn": "বর্তমান"
+    "en": "Previous role",
+    "ru": "Предыдущая должность",
+    "bn": "পূর্ববর্তী পদ"
   },
   "index.about_kicker": {
     "en": "Profile",
@@ -330,14 +330,14 @@
     "bn": "আমার সম্পর্কে"
   },
   "index.about_p1": {
-    "en": "I lead the <strong>Bangladesh Branch</strong> of <a href='https://atom-alliance.com/en/project/constuction/npp-rooppur/' target='_blank' rel='noopener'>AMT Engineering JSC</a> on the <a href='https://en.wikipedia.org/wiki/Rooppur_Nuclear_Power_Plant' target='_blank' rel='noopener'>Rooppur Nuclear Power Plant</a> project, overseeing budgets, contracts, logistics, and alignment between Russian and Bangladeshi teams.",
-    "ru": "Я <strong>директор филиала в НРБ</strong> (<a href='https://atom-alliance.com/en/project/constuction/npp-rooppur/' target='_blank'>AMT Engineering JSC</a>, <a href='https://en.wikipedia.org/wiki/Rooppur_Nuclear_Power_Plant' target='_blank'>АЭС Руппур</a>) — бюджеты, контракты, логистика и согласованная работа российских и бангладешских команд.",
-    "bn": "আমি <a href='https://atom-alliance.com/en/project/constuction/npp-rooppur/' target='_blank'>এএমটি ইঞ্জিনিয়ারিং জেএসসি</a>-র <strong>বাংলাদেশ শাখার পরিচালক</strong> — <a href='https://en.wikipedia.org/wiki/Rooppur_Nuclear_Power_Plant' target='_blank'>রূপপুর পারমাণবিক বিদ্যুৎ কেন্দ্র</a> প্রকল্পে। বাজেট, চুক্তি, লজিস্টিকস এবং রাশিয়ান ও বাংলাদেশী দলগুলোর সমন্বয়।"
+    "en": "From 2019 to 2026 I worked at <a href='https://atom-alliance.com/en/project/constuction/npp-rooppur/' target='_blank' rel='noopener'>AMT Engineering JSC</a> on the <a href='https://en.wikipedia.org/wiki/Rooppur_Nuclear_Power_Plant' target='_blank' rel='noopener'>Rooppur Nuclear Power Plant</a> project, progressing from Senior Administrator to <strong>Bangladesh Branch Director</strong>. My work included budgets, procurement, contracts, reporting and coordination between Russian and Bangladeshi teams.",
+    "ru": "С 2019 по 2026 год я работал в <a href='https://atom-alliance.com/en/project/constuction/npp-rooppur/' target='_blank' rel='noopener'>AMT Engineering JSC</a> на проекте <a href='https://en.wikipedia.org/wiki/Rooppur_Nuclear_Power_Plant' target='_blank' rel='noopener'>АЭС Руппур</a>, пройдя путь от старшего администратора до <strong>директора филиала в Бангладеш</strong>. Занимался бюджетами, закупками, контрактами, отчётностью и координацией международных команд.",
+    "bn": "২০১৯ থেকে ২০২৬ পর্যন্ত <a href='https://atom-alliance.com/en/project/constuction/npp-rooppur/' target='_blank' rel='noopener'>AMT Engineering JSC</a>-তে <a href='https://en.wikipedia.org/wiki/Rooppur_Nuclear_Power_Plant' target='_blank' rel='noopener'>রূপপুর পারমাণবিক বিদ্যুৎকেন্দ্র</a> প্রকল্পে সিনিয়র অ্যাডমিনিস্ট্রেটর থেকে <strong>বাংলাদেশ শাখার পরিচালক</strong> হিসেবে কাজ করেছি। বাজেট, ক্রয়, চুক্তি, প্রতিবেদন ও আন্তর্জাতিক দলের সমন্বয় ছিল আমার দায়িত্ব।"
   },
   "index.about_p2": {
-    "en": "In September 2026, I begin an <strong>MSc in Business Analytics</strong> at <a href='https://www.atu.ie' target='_blank' rel='noopener'>ATU Galway</a>. My goal is to move beyond acting on reports—to build and test the models that make them useful.",
-    "ru": "В сентябре 2026 года я начинаю <strong>магистратуру по бизнес-аналитике</strong> в <a href='https://www.atu.ie' target='_blank'>ATU Голуэй</a>. Я умею читать отчёт и действовать — хочу научиться строить и проверять модель за этим отчётом.",
-    "bn": "২০২৬ সালের সেপ্টেম্বরে আমি <a href='https://www.atu.ie' target='_blank'>এটিইউ গালওয়ে</a>-তে <strong>এমএসসি ইন বিজনেস অ্যানালিটিক্স</strong> শুরু করছি। আমি রিপোর্ট পড়ে সিদ্ধান্ত নিতে পারি; রিপোর্টের পিছনের মডেল তৈরি ও পরীক্ষা করতে শিখতে চাই।"
+    "en": "I am currently studying <strong>MSc Business Analytics</strong> at <a href='https://www.atu.ie' target='_blank' rel='noopener'>ATU Galway</a>. My academic work includes Power BI reporting, labour-market analysis and workforce-capacity research. I am interested in finance and procurement systems, business analysis and analytics roles.",
+    "ru": "Сейчас я учусь на <strong>магистратуре по бизнес-аналитике</strong> в <a href='https://www.atu.ie' target='_blank' rel='noopener'>ATU Голуэй</a>. Мои учебные проекты включают отчётность Power BI, анализ рынка труда и исследование рабочей нагрузки. Интересуюсь финансовыми системами, закупками и бизнес-аналитикой.",
+    "bn": "বর্তমানে <a href='https://www.atu.ie' target='_blank' rel='noopener'>ATU গলওয়ে</a>-তে <strong>এমএসসি বিজনেস অ্যানালিটিক্স</strong> অধ্যয়ন করছি। আমার একাডেমিক কাজের মধ্যে Power BI রিপোর্টিং, শ্রমবাজার বিশ্লেষণ ও কর্মী সক্ষমতা গবেষণা রয়েছে। ফাইন্যান্স ও ক্রয় ব্যবস্থাপনা সিস্টেম এবং বিজনেস অ্যানালিসিসে আগ্রহী।"
   },
   "index.journey_title": {
     "en": "Professional Journey",
@@ -345,9 +345,9 @@
     "bn": "পেশাগত যাত্রা"
   },
   "index.journey_item1_date": {
-    "en": "Feb 2024 — Present",
-    "ru": "Февраль 2024 — Настоящее время",
-    "bn": "ফেব্রুয়ারি ২০২৪ — বর্তমান"
+    "en": "Feb 2024 — 2026",
+    "ru": "Февраль 2024 — 2026",
+    "bn": "ফেব্রুয়ারি ২০২৪ — ২০২৬"
   },
   "index.journey_item1_title": {
     "en": "Director of Bangladesh Branch",
@@ -385,9 +385,9 @@
     "bn": "অপারেশন ব্যবস্থাপনা, সংগ্রহ, লজিস্টিকস, আর্থিক প্রতিবেদন, বেতন, নিরাপত্তা সম্মতি।"
   },
   "index.journey_item3_date": {
-    "en": "From Jan 2019 · Part-time",
-    "ru": "С января 2019 · Частичная занятость",
-    "bn": "জানুয়ারি ২০১৯ থেকে · খণ্ডকালীন"
+    "en": "2019–2026 · through AMT",
+    "ru": "2019–2026 · через AMT",
+    "bn": "২০১৯–২০২৬ · AMT-এর মাধ্যমে"
   },
   "index.journey_item3_title": {
     "en": "Part-time support through AMT Engineering",
@@ -420,9 +420,9 @@
     "bn": "শিক্ষা"
   },
   "index.education_item1_date": {
-    "en": "Starts September 2026",
-    "ru": "Начало: сентябрь 2026",
-    "bn": "শুরু: সেপ্টেম্বর ২০২৬"
+    "en": "September 2026 — expected September 2027",
+    "ru": "Сентябрь 2026 — ожидается сентябрь 2027",
+    "bn": "সেপ্টেম্বর ২০২৬ — প্রত্যাশিত সেপ্টেম্বর ২০২৭"
   },
   "index.education_item1_title": {
     "en": "MSc Business Analytics",
@@ -1530,9 +1530,9 @@
     "bn": "নিয়োগকারী ও বিশ্ববিদ্যালয়ের জন্য প্রসঙ্গ"
   },
   "biography.meta_desc": {
-    "en": "Professional background: Director of Bangladesh Branch, AMT Engineering (Rooppur project). Education in Bangladesh and Russia, MSc at ATU Galway. By Nelson Baroi.",
-    "ru": "Профессиональный путь: директор филиала в НРБ (АЭС Руппур), образование в Бангладеш и России, магистратура в ATU Голуэй. Нелсон Барой.",
-    "bn": "পেশাগত পটভূমি: এএমটি ইঞ্জিনিয়ারিং বাংলাদেশ শাখার পরিচালক (রূপপুর প্রকল্প), বাংলাদেশ ও রাশিয়ায় শিক্ষা, এটিইউ গালওয়েতে এমএসসি। নেলসন বারোই।"
+    "en": "Nelson Baroi’s professional background: former AMT Engineering branch director, and current MSc Business Analytics student in Galway, Ireland.",
+    "ru": "Профессиональный путь Нельсона Барои: бывший директор филиала AMT Engineering, сейчас магистрант бизнес-аналитики в Голуэе, Ирландия.",
+    "bn": "নেলসন বাড়ৈর পেশাগত পটভূমি: AMT Engineering-এর সাবেক শাখা পরিচালক, বর্তমানে আয়ারল্যান্ডের গলওয়েতে বিজনেস অ্যানালিটিক্সের স্নাতকোত্তর শিক্ষার্থী।"
   },
   "biography.toc_title": {
     "en": "On this page",
@@ -1720,9 +1720,9 @@
     "bn": "নেলসনের বর্তমান পদ কী?"
   },
   "guide.work.a": {
-    "en": "Nelson leads AMT Engineering JSC’s Bangladesh branch on the Rooppur Nuclear Power Plant project. His responsibilities include budgets, contracts, logistics and coordination between Russian and Bangladeshi teams.",
-    "ru": "Нельсон руководит бангладешским филиалом AMT Engineering JSC на проекте АЭС «Руппур»: бюджеты, договоры, логистика и координация российских и бангладешских команд.",
-    "bn": "নেলসন রূপপুর পারমাণবিক বিদ্যুৎকেন্দ্র প্রকল্পে AMT Engineering JSC-এর বাংলাদেশ শাখার পরিচালক। তাঁর দায়িত্বে বাজেট, চুক্তি, লজিস্টিকস এবং রুশ ও বাংলাদেশি দলের সমন্বয় রয়েছে."
+    "en": "Nelson is an MSc Business Analytics student at ATU Galway. Previously he spent over seven years at AMT Engineering, including as Bangladesh branch director, working across budgets, procurement, contracts, reporting and international coordination.",
+    "ru": "Нелсон учится на магистратуре по бизнес-аналитике в ATU Голуэй. Ранее он более семи лет работал в AMT Engineering, в том числе директором филиала в Бангладеш.",
+    "bn": "নেলসন ATU গলওয়েতে বিজনেস অ্যানালিটিক্সে স্নাতকোত্তর করছেন। পূর্বে সাত বছরেরও বেশি AMT Engineering-এ, বাংলাদেশ শাখার পরিচালকসহ বিভিন্ন ভূমিকায় কাজ করেছেন।"
   },
   "guide.source": {
     "en": "Read the source page",
@@ -1740,14 +1740,14 @@
     "bn": "AMT Engineering-এর দায়িত্বের অংশ হিসেবে তিনি Freyssinet-কে খণ্ডকালীন সহায়তা দিয়েছেন: জানুয়ারি ২০১৯–জানুয়ারি ২০২২ ক্রয়সংক্রান্ত কাজ, এরপর জানুয়ারি ২০২২ থেকে প্রশাসনিক সহায়তা। এটি আলাদা পূর্ণকালীন চাকরি ছিল না।"
   },
   "guide.study.q": {
-    "en": "What are his study plans?",
-    "ru": "Каковы планы на учёбу?",
-    "bn": "তাঁর পড়াশোনার পরিকল্পনা কী?"
+    "en": "What is he studying?",
+    "ru": "Что он изучает?",
+    "bn": "তিনি কী অধ্যয়ন করছেন?"
   },
   "guide.study.a": {
-    "en": "The planned start of his MSc in Business Analytics at ATU Galway is September 2026. His bachelor’s degree in Business Informatics is from Kalmyk State University, Russia (2014–2018).",
-    "ru": "Начало магистратуры Business Analytics в ATU Galway запланировано на сентябрь 2026 года. Бакалавриат по бизнес-информатике — Калмыцкий государственный университет, Россия (2014–2018).",
-    "bn": "ATU Galway-তে Business Analytics বিষয়ে স্নাতকোত্তর শুরু করার পরিকল্পনা সেপ্টেম্বর ২০২৬-এ। তিনি রাশিয়ার Kalmyk State University-তে Business Informatics-এ স্নাতক করেছেন (২০১৪–২০১৮)।"
+    "en": "He began MSc Business Analytics at ATU Galway in September 2026, with expected completion in September 2027. He holds a bachelor’s degree in Business Informatics from Kalmyk State University, Russia (2014–2018).",
+    "ru": "В сентябре 2026 года он начал магистратуру по бизнес-аналитике в ATU Голуэй, ожидаемое окончание — сентябрь 2027 года. Бакалавр бизнес-информатики, Калмыцкий государственный университет (2014–2018).",
+    "bn": "তিনি সেপ্টেম্বর ২০২৬-এ ATU গলওয়েতে এমএসসি বিজনেস অ্যানালিটিক্স শুরু করেছেন, প্রত্যাশিত সমাপ্তি সেপ্টেম্বর ২০২৭। রাশিয়ার কালমিক স্টেট ইউনিভার্সিটি থেকে বিজনেস ইনফরমেটিক্সে স্নাতক (২০১৪–২০১৮)।"
   },
   "guide.projects.q": {
     "en": "Where can I see his work?",
