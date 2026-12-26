@@ -48,7 +48,22 @@ class SiteTests(unittest.TestCase):
         for page in PAGES: self.assertNotIn('personal.html',(ROOT/page).read_text(encoding='utf-8'))
     def test_certificates_and_cv(self):
         courses=html.parse(str(ROOT/'courses.html'))
-        self.assertEqual(len(courses.xpath('//article[contains(@class,"certificate-card")]')),8)
+        for lang in ['en','ru','bn']:
+            page=html.parse(str(ROOT/'courses.html' if lang=='en' else ROOT/lang/'courses.html'))
+            cards=page.xpath('//article[contains(@class,"certificate-card")]')
+            self.assertEqual(len(cards),13)
+            training=page.xpath('//article[@data-issuer="datavant"]')
+            self.assertEqual(len(training),5)
+            self.assertEqual(len(page.xpath('//article[@data-issuer="datavant" and @data-record-type="training"]')),4)
+            self.assertEqual(len(page.xpath('//article[@data-issuer="datavant" and @data-record-type="acknowledgment"]')),1)
+            self.assertEqual({card.xpath('string(.//h2)'):card.xpath('string(.//time/@datetime)') for card in training},{
+                'GDPR Training: Handling Workforce Data':'2026-12-18',
+                'GDPR Training: Processing Life Sciences Client Data':'2026-12-18',
+                'New Hire Compliance & Security Training':'2026-12-14',
+                'Sensitive Data Handling':'2026-11-10',
+                'EU/UK GDPR Employee Privacy Notice Acknowledgment':'2026-11-19',
+            })
+            self.assertFalse(page.xpath('//article[@data-issuer="datavant"]//a'))
         self.assertEqual(len(courses.xpath('//a[contains(@href,"datacamp.com/completed/statement-of-accomplishment/course/")]')),2)
         self.assertEqual(len(courses.xpath('//a[contains(@href,"coursera.org/verify/")]')),6)
         self.assertFalse(courses.xpath('//canvas|//iframe'))
