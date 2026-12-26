@@ -48,7 +48,8 @@ class SiteTests(unittest.TestCase):
         for page in PAGES: self.assertNotIn('personal.html',(ROOT/page).read_text(encoding='utf-8'))
     def test_certificates_and_cv(self):
         courses=html.parse(str(ROOT/'courses.html'))
-        self.assertEqual(len(courses.xpath('//article[contains(@class,"certificate-card")]')),6)
+        self.assertEqual(len(courses.xpath('//article[contains(@class,"certificate-card")]')),8)
+        self.assertEqual(len(courses.xpath('//a[contains(@href,"datacamp.com/statement-of-accomplishment/course/")]')),2)
         self.assertEqual(len(courses.xpath('//a[contains(@href,"coursera.org/verify/")]')),6)
         self.assertFalse(courses.xpath('//canvas|//iframe'))
         cv=html.parse(str(ROOT/'cv.html')); self.assertTrue(cv.xpath('//a[@download and contains(@href,"cv.pdf")]'))
