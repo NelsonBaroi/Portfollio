@@ -1675,9 +1675,19 @@
     "bn": "প্রকল্পের কাজ দেখুন"
   },
   "courses.summary": {
-    "en": "Six completed, non-credit courses from Google and IBM, offered through Coursera. Certificates are in English.",
-    "ru": "Шесть завершённых курсов Google и IBM на Coursera, без академических кредитов. Сертификаты на английском.",
-    "bn": "Coursera-তে Google ও IBM-এর ছয়টি সম্পন্ন নন-ক্রেডিট কোর্স। সনদগুলো ইংরেজিতে।"
+    "en": "Eight completed, non-credit courses: six from Google and IBM on Coursera, and two DataCamp course statements of accomplishment. Credentials are in English.",
+    "ru": "Восемь завершённых курсов без академических кредитов: шесть от Google и IBM на Coursera и два курса DataCamp. Документы о прохождении курсов на английском.",
+    "bn": "আটটি সম্পন্ন নন-ক্রেডিট কোর্স: Coursera-তে Google ও IBM-এর ছয়টি এবং DataCamp-এর দুটি কোর্স। সনদগুলো ইংরেজিতে।"
+  },
+  "courses.datacamp_statement": {
+    "en": "Course statement of accomplishment",
+    "ru": "Свидетельство о прохождении курса",
+    "bn": "কোর্স সম্পন্ন করার সনদ"
+  },
+  "courses.datacamp_link": {
+    "en": "View on DataCamp",
+    "ru": "Посмотреть в DataCamp",
+    "bn": "DataCamp-এ দেখুন"
   },
   "courses.download": {
     "en": "Download certificate — PDF",
