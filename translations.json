@@ -1675,9 +1675,29 @@
     "bn": "প্রকল্পের কাজ দেখুন"
   },
   "courses.summary": {
-    "en": "Eight completed, non-credit courses: six from Google and IBM on Coursera, and two DataCamp course statements of accomplishment. Credentials are in English.",
-    "ru": "Восемь завершённых курсов без академических кредитов: шесть от Google и IBM на Coursera и два курса DataCamp. Документы о прохождении курсов на английском.",
-    "bn": "আটটি সম্পন্ন নন-ক্রেডিট কোর্স: Coursera-তে Google ও IBM-এর ছয়টি এবং DataCamp-এর দুটি কোর্স। সনদগুলো ইংরেজিতে।"
+    "en": "Eight completed, non-credit courses: six from Google and IBM on Coursera, and two DataCamp course statements of accomplishment. Also listed below are five Datavant Academy workplace records: four training completions and one privacy notice acknowledgment. Credentials are in English.",
+    "ru": "Восемь завершённых курсов без академических кредитов: шесть от Google и IBM на Coursera и два курса DataCamp. Ниже также указаны пять внутренних записей Datavant Academy: четыре о завершении обучения и одна об ознакомлении с уведомлением о конфиденциальности. Документы на английском.",
+    "bn": "আটটি সম্পন্ন নন-ক্রেডিট কোর্স: Coursera-তে Google ও IBM-এর ছয়টি এবং DataCamp-এর দুটি কোর্স। নিচে Datavant Academy-এর কর্মক্ষেত্রের পাঁচটি রেকর্ডও রয়েছে: চারটি প্রশিক্ষণ সম্পন্ন করার এবং একটি গোপনীয়তা বিজ্ঞপ্তি স্বীকার করার রেকর্ড। নথিগুলো ইংরেজিতে।"
+  },
+  "courses.datavant_heading": {
+    "en": "Datavant Academy — workplace training records",
+    "ru": "Datavant Academy — записи о внутреннем обучении",
+    "bn": "Datavant Academy — কর্মক্ষেত্রের প্রশিক্ষণের রেকর্ড"
+  },
+  "courses.datavant_note": {
+    "en": "Internal workplace records, not independent professional certifications. Completion dates are shown; the original documents and verification links are not publicly available.",
+    "ru": "Это внутренние записи о корпоративном обучении, а не независимые профессиональные сертификаты. Указаны даты завершения; исходные документы и ссылки для проверки не опубликованы.",
+    "bn": "এগুলো কর্মক্ষেত্রের অভ্যন্তরীণ রেকর্ড, স্বতন্ত্র পেশাগত সনদ নয়। সম্পন্ন করার তারিখ দেওয়া হয়েছে; মূল নথি ও যাচাইয়ের লিংক প্রকাশ করা হয়নি।"
+  },
+  "courses.datavant_completion": {
+    "en": "Workplace training completion",
+    "ru": "Завершение внутреннего обучения",
+    "bn": "কর্মক্ষেত্রের প্রশিক্ষণ সম্পন্ন"
+  },
+  "courses.datavant_acknowledgment": {
+    "en": "Internal privacy notice acknowledgment — not a professional certification",
+    "ru": "Внутреннее подтверждение ознакомления с уведомлением о конфиденциальности — не профессиональная сертификация",
+    "bn": "অভ্যন্তরীণ গোপনীয়তা বিজ্ঞপ্তি স্বীকারের রেকর্ড — পেশাগত সনদ নয়"
   },
   "courses.datacamp_statement": {
     "en": "Course statement of accomplishment",
